@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Practico4">
+        
+        <!-- SplashActivity es el punto de entrada -->
+        <activity
+            android:name=".ui.theme.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Practico4">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- LoginActivity -->
+        <activity
+            android:name=".ui.theme.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Practico4" />
+        
+        <!-- Transicion -->
+        <activity
+            android:name=".ui.theme.Transicion"
+            android:exported="false"
+            android:theme="@style/Theme.Practico4" />
+        
+        <!-- MainActivity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Practico4" />
+        
+        <!-- DetalleRutaActivity -->
+        <activity
+            android:name=".ui.theme.DetalleRutaActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Practico4" />
+        
+        <!-- MapaRutaActivity -->
+        <activity
+            android:name=".ui.theme.MapaRutaActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Practico4" />
+        
+        <!-- Google Play Services version -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBVqOW7gN-xQ3h9UZ5rNVZYxY9rJyLKqWY" />
+    </application>
+
+</manifest>
